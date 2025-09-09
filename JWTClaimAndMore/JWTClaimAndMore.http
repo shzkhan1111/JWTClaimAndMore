@@ -1,0 +1,6 @@
+@JWTClaimAndMore_HostAddress = http://localhost:5054
+
+GET {{JWTClaimAndMore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
